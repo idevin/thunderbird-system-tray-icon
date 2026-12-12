@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="thunderbird-system-tray-icon header" width="100%"></p>
+
 # Close to Tray
 
 When you close Thunderbird's main window, Thunderbird stays running and a system tray icon remains visible. Click the icon to hide the open window or show that same window again. Opening Thunderbird from the application menu or a pinned icon shows that window too. Quit from the tray menu, or with **File → Quit**.
